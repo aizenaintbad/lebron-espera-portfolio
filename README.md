@@ -7,7 +7,9 @@ vanilla JavaScript. No build step, no framework, no tracking.
 
 **https://lebron-espera.vercel.app** — deployed on Vercel (production).
 
-Redeploy after edits:
+The repository `aizenaintbad/lebron-espera-portfolio` is connected to the Vercel
+project, so every push to `main` deploys automatically. A manual deploy is still
+possible from this folder:
 
 ```powershell
 vercel deploy . --prod --yes --project lebron-espera
